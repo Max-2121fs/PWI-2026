@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registro</h1>
+    <form>
+        <div>
+            <!-- Label se usa para describir que debe ingresarce en un campo -->
+            <label for="nombre y apellido">Nombre completo:</label>
+            <input type="text" id="nombre y apellido">
+        </div>
+        <div>
+            <label for="mail">Ingresa un correo electronico:</label>
+            <input type="email" id="mail">
+        </div>
+        <button type="submit">Enviar</button>
+        <div>
+            <label for="pais">Selecciona el pais</label>
+            <select id="pais">
+                <option value="ar">Argentina</option>
+                <option value="br">Brasil</option>
+                <option value="co">Colombia</option>
+                <option value="0" selected disabled>No seleccionado</option>
+            </select>
+        </div>
+        <div>
+            <label for="description">Ingrese una descripcion</label>
+            <textarea name="" id="descripcion" rows="10" cols="20"></textarea>
+        </div>
+    </form>
+</body>
+</html>

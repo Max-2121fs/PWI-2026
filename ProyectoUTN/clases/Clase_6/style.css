@@ -1,0 +1,40 @@
+/*fuentes y texto
+text-decoration: subryado tachado
+text-shadown: sombra. el orden de los valores es fijo, si es a izquierda o derecha va con valores negativos o positivos
+el positivo hacia abajo y negativo hacia arriba
+el tercer valor indica como se difumina la sombra (blur)
+en resumen x y blur
+font-style: tipo de fuente italic normal obliqua
+box modeling: propiedades que maneja las cajas de los elementos
+background-color
+*/
+
+
+.title{
+    /*text-decoration: 1px solid underline;*/
+    /*text-shadow: 0px 0px 2px black ;*/
+
+
+
+}
+.caja{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+/* en css los elementos pueden ser 
+en linea(in line) no permite modificar dimensiones
+ocupa sus dimensiones
+por ejemplo las anclas 
+en bloque (block) permite modificar dimensiones
+                    ocupa un bloque
+                    por ejemplo div
+en linea y en bloque (inline-block)
+    dimensiones modificables y se pueden poner uno al lado del otro
+
+por defecto debe ser de una de esas 3 categorias
+*/
+button{
+    width: 100px;
+    height: 100px;
+}
